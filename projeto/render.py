@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 mode=sys.argv[1]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--allow-file-access-from-files'])
-    g=b.new_page(); g.on('pageerror',lambda e:print('ERR',e)); g.goto('file://'+os.path.dirname(os.path.abspath(__file__))+'/'+(os.environ.get('PAGE') or 'index.html'))
+    g=b.new_page(); g.on('pageerror',lambda e:print('ERR',e)); g.goto('file:///home/claude/sombra/'+(os.environ.get('PAGE') or 'index.html'))
     g.evaluate("document.fonts.load('700 60px Poppins').then(()=>{X.font='700 60px Poppins';X.fillText('a',0,0)})")
     shot=lambda t:base64.b64decode(g.evaluate("t=>{draw(t);return cv.toDataURL('image/jpeg',.93)}",t).split(',')[1])
     if mode=='s':
