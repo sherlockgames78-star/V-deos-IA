@@ -1,3 +1,12 @@
+# FORMATO ATUAL (desde 01/01/2027): curiosidades com luta
+As histórias em 3 episódios acabaram ("Minha Sombra" foi cancelada). O que está mais abaixo vale só para estilo e render.
+- Um vídeo = uma curiosidade verdadeira (conferir em 2 fontes) provada por uma luta. 22 a 32 s, sem narração, completo em si.
+- Estrutura: gancho com golpe no primeiro segundo + pergunta aberta -> volta no tempo -> luta -> pausa no impacto com a explicação -> consequência engraçada -> virada -> pergunta para comentar e seguir nos 3 s finais. Algo muda na tela a cada 2 ou 3 s.
+- Visual: ginásio laranja e amarelo, herói azul de cachecol vermelho, rival azul-marinho com contorno branco.
+- Modelo: `cur1.js` + `cur1.html` + `audio_cur1.py`. A luta são quadros-chave (HK = herói, RK = rival) e a lista HITS; a mira, o passo à frente, a câmera e a parada no impacto são automáticos.
+- Render: numa pasta de trabalho, `PAGE=cur1.html python3 info.py` (tempos para o som), `audio_cur1.py`, `PAGE=cur1.html render.py s 0 1.5 8` (testes) e `render.py r 0 N a.mp4`. Juntar com loudnorm I=-14.
+
+---
 # Séries stickman: guia de produção
 
 ## Formato

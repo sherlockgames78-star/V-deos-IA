@@ -1,1 +1,15 @@
-{"historia": "Minha Sombra", "proximo_episodio": 3, "aguardando_aprovacao": null, "postados": [{"historia": "Minha Sombra", "episodio": 1, "data": "2026-12-31"}, {"historia": "Minha Sombra", "episodio": 2, "data": "2027-01-01"}]}
+{
+ "formato": "curiosidade com luta",
+ "postados": [],
+ "aguardando_aprovacao": {
+  "numero": 1,
+  "tema": "luva de boxe protege a mão de quem bate",
+  "arquivo": "curiosidade-001-luva.mp4",
+  "criado_em": "2027-01-01",
+  "legenda": "A luva de boxe não foi feita pra proteger a cabeça. 🥊 Você lutaria COM ou SEM luva? #curiosidades #boxe #stickman #animacao #vocesabia"
+ },
+ "proximas_ideias": [
+  "por que quase não se sente dor na hora da briga",
+  "o soco do camarão mantis"
+ ]
+}
